@@ -1,0 +1,33 @@
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#0f0a15;color:#f6eefb;font:16px/1.55 system-ui,sans-serif;padding-bottom:7rem}
+.caja{max-width:760px;margin:auto;padding:1.2rem}
+h1{font:italic 2rem Georgia,serif;margin-bottom:1rem}h2{font-size:1.15rem;margin:2rem 0 .7rem;color:#ff8fcb}
+a{color:#c7a4ff}
+label{display:block;margin:.9rem 0;font-weight:600;font-size:.95rem}
+label small,.ayuda{display:block;font-weight:400;color:#bfb0cc;font-size:.88rem}
+input,textarea,select{width:100%;margin-top:.3rem;padding:.7rem;font:inherit;color:inherit;background:#1d1428;border:1px solid #46345c;border-radius:9px}
+input[type=checkbox]{width:auto;margin-right:.5rem}
+textarea{min-height:7rem;resize:vertical}
+button,.btn{font:600 .95rem system-ui,sans-serif;color:#fff;background:#2c1e3d;border:1px solid #5a4378;border-radius:99px;padding:.55rem 1.1rem;cursor:pointer;text-decoration:none;display:inline-block}
+button.principal,.btn.principal{background:linear-gradient(100deg,#d9127f,#7a2cf0);border-color:transparent}
+button:disabled{opacity:.45;cursor:default}
+button.peligro{color:#ff9aa8;border-color:#7d3346;background:transparent}
+.fila{display:flex;gap:.5rem;flex-wrap:wrap;align-items:center}
+.pestanas{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.2rem}
+.pestanas [aria-pressed=true]{background:#7a2cf0}
+.item{display:flex;gap:.8rem;align-items:center;background:#1a1224;border:1px solid #36274a;border-radius:12px;padding:.6rem;margin-top:.6rem}
+.item img,.item .sin{width:64px;height:64px;object-fit:cover;border-radius:8px;background:#3a2352;flex:none}
+.item div:nth-child(2){flex:1;min-width:0;overflow-wrap:anywhere}
+.item small{display:block;color:#bfb0cc}
+.item button{padding:.4rem .75rem}
+.fotos{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:.7rem;margin-top:.8rem}
+.foto{background:#1a1224;border:2px solid #36274a;border-radius:12px;padding:.35rem}
+.foto.es-portada{border-color:#ff2ea6}
+.foto img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:8px;display:block}
+.foto .fila{justify-content:center;gap:.25rem;margin-top:.35rem}
+.foto button{padding:.25rem .55rem;font-size:.85rem}
+.par{display:flex;gap:.5rem;align-items:flex-end;flex-wrap:wrap;margin-bottom:.5rem}.par input{flex:1 1 160px;width:auto}
+.publicar{position:fixed;left:0;right:0;bottom:0;background:#160f20;border-top:1px solid #46345c;padding:.8rem 1.2rem;display:flex;gap:1rem;justify-content:center;align-items:center;flex-wrap:wrap}
+#estado{position:fixed;left:1rem;right:1rem;top:1rem;max-width:620px;margin:auto;background:#2c1e3d;border:1px solid #ff8fcb;border-radius:12px;padding:.8rem 1rem;z-index:5;cursor:pointer}
+#estado[hidden]{display:none}
+.ocupado #app{opacity:.5;pointer-events:none}

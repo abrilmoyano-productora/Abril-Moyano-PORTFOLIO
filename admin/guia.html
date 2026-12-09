@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex">
+<title>Guía de uso — Portfolio de Abril Moyano</title>
+<style>
+body{font:16px/1.6 system-ui,sans-serif;max-width:720px;margin:auto;padding:1.5rem;color:#1d1424;background:#fff}
+h1{font:italic 2rem Georgia,serif;color:#b0106b;line-height:1.2}h2{margin-top:2rem;color:#6a22d0;font-size:1.3rem;break-after:avoid}h3{margin-top:1.2rem;font-size:1.05rem;break-after:avoid}
+li{margin:.35rem 0}code{background:#f3ecfd;padding:.05rem .35rem;border-radius:4px;overflow-wrap:anywhere}.nota{background:#fff0f8;border-left:4px solid #ff2ea6;padding:.7rem 1rem}
+</style></head><body>
+<h1>Guía de uso de tu portfolio</h1>
+<p>La publicación se hace una sola vez (parte 1). Después, todo se maneja desde el panel (parte 2). Conviene hacer la parte 1 en una computadora.</p>
+
+<h2>1. Publicar la web (una sola vez, unos 20 minutos)</h2>
+<h3>A. Crear la cuenta y el repositorio</h3>
+<ol>
+<li>Entrá a <code>github.com</code> y creá una cuenta gratuita con tu correo. El nombre de usuario va a ser parte de la dirección de tu web, así que elegí uno prolijo (por ejemplo, algo con tu nombre).</li>
+<li>Arriba a la derecha: <b>+</b> → <b>New repository</b>.</li>
+<li>En <b>Repository name</b> escribí <code>TUUSUARIO.github.io</code> (con tu usuario real).</li>
+<li>Dejalo en <b>Public</b> y tocá <b>Create repository</b>.</li>
+</ol>
+<h3>B. Subir los archivos</h3>
+<ol>
+<li>Descomprimí el ZIP en tu computadora.</li>
+<li>En el repositorio recién creado, tocá el enlace <b>uploading an existing file</b>.</li>
+<li>Abrí la carpeta <code>portfolio-abril</code>, seleccioná <b>todo lo que está adentro</b> (no la carpeta en sí) y arrastralo a la página.</li>
+<li>Esperá a que termine y tocá <b>Commit changes</b>.</li>
+</ol>
+<p class="nota"><code>index.html</code> tiene que quedar a la vista en la primera pantalla del repositorio, no dentro de otra carpeta.</p>
+<h3>C. Activar la web</h3>
+<ol>
+<li><b>Settings</b> → <b>Pages</b>.</li>
+<li>En <b>Source</b> elegí <b>Deploy from a branch</b>; en <b>Branch</b>, <code>main</code> y <code>/ (root)</code>. Tocá <b>Save</b>.</li>
+<li>Esperá unos minutos. Tu web queda en <code>https://TUUSUARIO.github.io</code> y el panel en <code>https://TUUSUARIO.github.io/admin/</code>. Guardá las dos en favoritos.</li>
+</ol>
+<h3>D. Crear tu clave para el panel</h3>
+<ol>
+<li>En GitHub: tu foto → <b>Settings</b> → <b>Developer settings</b> (al final del menú) → <b>Personal access tokens</b> → <b>Fine-grained tokens</b> → <b>Generate new token</b>.</li>
+<li>Nombre: <code>Panel portfolio</code>.</li>
+<li><b>Expiration</b>: un año es una buena opción (también existe "No expiration", más cómoda pero menos segura).</li>
+<li><b>Repository access</b>: <b>Only select repositories</b> → tu repositorio <code>.github.io</code>.</li>
+<li><b>Permissions</b> → permisos del repositorio → <b>Contents</b>: <b>Read and write</b>. No hace falta ninguno más.</li>
+<li><b>Generate token</b> y copiá la clave. GitHub la muestra una sola vez: guardala en un gestor de contraseñas.</li>
+</ol>
+<p class="nota">Esa clave permite modificar tu web. No la mandes por chat ni la guardes en el repositorio. Si se te pierde o se filtra, borrala en la misma pantalla y generá otra.</p>
+
+<h2>2. Usar el panel</h2>
+<p>Entrá a <code>/admin/</code>, completá usuario, repositorio y clave. Nada cambia en la web hasta que tocás <b>Publicar cambios</b>. Si cerrás la página antes, se pierde lo que no publicaste.</p>
+<h3>Primera carga recomendada</h3>
+<ol>
+<li>Pestaña <b>Mis datos y portada</b>: subí las tres fotos de portada y tu foto de "Sobre mí".</li>
+<li>Escribí tu correo y revisá los textos, para que suenen a vos.</li>
+<li><b>Publicar cambios</b>.</li>
+</ol>
+<h3>Crear un álbum de fotos</h3>
+<ol>
+<li>Pestaña <b>Fotografía</b> → <b>+ Nuevo álbum</b>.</li>
+<li>Completá nombre (por ejemplo, "Evento de fin de año 2026"), categoría, fecha y descripción.</li>
+<li><b>+ Agregar fotos</b> y seleccioná todas las que quieras.</li>
+<li>Tocá <b>★</b> en la foto que va de portada (por ejemplo, la grupal).</li>
+<li><b>Publicar cambios</b> y esperá el mensaje "¡Publicado!".</li>
+</ol>
+<h3>Agregar fotos o cambiar un álbum</h3>
+<p><b>Fotografía</b> → <b>Editar</b>. Podés cambiar textos y portada, sumar, quitar o reordenar fotos. Después, <b>Publicar cambios</b>.</p>
+<h3>Crear un proyecto audiovisual</h3>
+<ol>
+<li>Pestaña <b>Producción</b> → <b>+ Nuevo proyecto</b>.</li>
+<li>Completá nombre, tipo de producción, año, descripción y tu rol.</li>
+<li>Subí las fotos del detrás de escena y elegí la portada.</li>
+<li>Videos: subilos a YouTube (pueden ser "No listado") o Vimeo y pegá el enlace. Los archivos de video no se suben al panel.</li>
+<li>Sumá el equipo si corresponde y tocá <b>Publicar cambios</b>.</li>
+</ol>
+<h3>Otras cosas útiles</h3>
+<ul>
+<li><b>Ordenar</b>: las flechas ↑ ↓ de la lista definen qué aparece primero.</li>
+<li><b>Borrador</b>: destildá "Visible en la web". No se muestra, pero ojo: el repositorio es público, así que no es un lugar privado.</li>
+<li><b>Categorías nuevas</b>: en <b>Mis datos y portada</b>, al final.</li>
+</ul>
+
+<h2>3. Para que dure años</h2>
+<ul>
+<li><b>Fotos</b>: subí tus JPG normales; el panel las achica. Subí de a 30 o 40 por publicación. Si una foto HEIC de iPhone no abre, exportala como JPG.</li>
+<li><b>Guardá siempre tus originales</b> en otro lado: la web usa copias reducidas, no sirve como respaldo.</li>
+<li><b>Espacio</b>: GitHub Pages es gratis para repositorios públicos. La web publicada admite hasta 1 GB y unos 100 GB de visitas por mes. Calculá del orden de algunos miles de fotos; las fotos borradas siguen ocupando lugar en el historial.</li>
+<li><b>Permiso de las personas</b>: antes de publicar fotos donde se reconoce a alguien (sobre todo menores), pedí autorización.</li>
+<li><b>Copia de la web</b>: cada tanto, en el repositorio: <b>Code</b> → <b>Download ZIP</b>. Funciona en cualquier otro hosting de páginas estáticas.</li>
+<li><b>Dominio propio</b> (opcional y pago): se configura en <b>Settings</b> → <b>Pages</b> → <b>Custom domain</b>. En ese caso, en el panel escribí a mano usuario y repositorio.</li>
+</ul>
+
+<h2>4. Si algo no anda</h2>
+<ul>
+<li><b>No veo los cambios</b>: esperá unos minutos y recargá.</li>
+<li><b>"La clave no es válida o venció"</b>: generá otra (parte 1, D).</li>
+<li><b>"No encontré el repositorio"</b>: revisá que el nombre esté exacto y que la clave tenga acceso a ese repositorio.</li>
+<li><b>La publicación se cortó</b>: sin cerrar la página, tocá otra vez <b>Publicar cambios</b>.</li>
+</ul>
+</body></html>
